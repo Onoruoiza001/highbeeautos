@@ -1,0 +1,114 @@
+body {
+    background-image: url("bgimg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.login {
+    text-align: center;
+    font-size: 60px;
+    margin: none;
+    text-shadow: 0 0 6px white;
+    transition: all 0.3s ease;
+}
+
+.login:hover {
+    color: blue;
+    text-shadow: 0 0 6px black;
+}
+
+.sub-heading {
+    text-align: center;
+    font-size: 21px;
+}
+
+.login-section {
+    width: 400px;
+    border-radius: 25px;
+    background-color: rgba(255, 255, 255, 0.65);
+    color: black;
+    padding: 20px;
+    box-shadow: 0px 0px 15px 2px black;
+
+}
+fieldset {
+  font-weight:bold;
+  border-radius:12px;
+  border:2px solid blue;
+}
+a {
+    color: rgb(11, 90, 209);
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: rgb(64, 135, 240);
+    font-size: 18px;
+}
+
+.input {
+    width: 85%;
+    margin: 4px, 10px;
+    background-color: lightgray;
+    padding:8px;
+}
+
+.login-btn {
+    display: flex;
+    color: white;
+    background-color: blue;
+    font-size:20px;
+    border-radius: 8px;
+    text-align: center;
+    justify-content:center;
+    margin: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border: 2px solid white;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    transition: 0.3s ease-in-out;
+    width:100%
+}
+
+.rem-check-box {
+    display: -webkit-inline-flex;
+    cursor: pointer;
+}
+
+#remember {
+    cursor: pointer;
+}
+
+#remember:checked {
+    border: 2px solid black;
+}
+
+.login-btn:hover {
+    background-color: rgb(6, 6, 70);
+    border: 2px solid lightblue;
+    box-shadow:0px 0px 10px 1px black;
+
+}
+
+.sign-up {
+    margin-top: 10px;
+}
+
+.footer {
+    text-align:center;
+    font-size:14px;
+    margin-top:20px;
+}
